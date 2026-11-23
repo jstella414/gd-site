@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="125.091" height="124.957" viewBox="0 0 125.091 124.957">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_394" data-name="Rectangle 394" width="125.091" height="124.957" fill="none" stroke="#455e63" stroke-width="8"/>
+    </clipPath>
+  </defs>
+  <g id="Group_61" data-name="Group 61" transform="translate(0 0)">
+    <g id="Group_58" data-name="Group 58" transform="translate(0 0)">
+      <g id="Group_57" data-name="Group 57" clip-path="url(#clip-path)">
+        <line id="Line_15" data-name="Line 15" y2="113.947" transform="translate(62.545 5.505)" fill="none" stroke="#455e63" stroke-linecap="round" stroke-miterlimit="10" stroke-width="8"/>
+      </g>
+    </g>
+    <line id="Line_16" data-name="Line 16" x2="51.331" y2="51.331" transform="translate(36.879 36.813)" fill="none" stroke="#455e63" stroke-linecap="round" stroke-miterlimit="10" stroke-width="8"/>
+    <line id="Line_17" data-name="Line 17" y1="51.97" x2="51.97" transform="translate(36.56 36.494)" fill="none" stroke="#455e63" stroke-linecap="round" stroke-miterlimit="10" stroke-width="8"/>
+    <g id="Group_60" data-name="Group 60" transform="translate(0 0)">
+      <g id="Group_59" data-name="Group 59" clip-path="url(#clip-path)">
+        <line id="Line_18" data-name="Line 18" x2="114.081" transform="translate(5.505 62.479)" fill="none" stroke="#455e63" stroke-linecap="round" stroke-miterlimit="10" stroke-width="8"/>
+      </g>
+    </g>
+  </g>
+</svg>
